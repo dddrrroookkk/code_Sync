@@ -74,7 +74,7 @@ const Home = () => {
       <footer>
         <h4>
           Built with 💛 &nbsp; by &nbsp;
-          <a href="https://github.com/Raghunandan0">Raghunandan0</a>
+          <a href="https://github.com/dddrrroookkk/code_Sync">Yousuf khan</a>
         </h4>
       </footer>
     </div>
